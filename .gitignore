@@ -1,2 +1,3 @@
 gen/*
 custom/out/
+v*/*.uncompressed
